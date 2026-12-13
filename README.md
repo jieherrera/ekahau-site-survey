@@ -124,3 +124,4 @@ Copy the entire project folder, including floor plans and survey files, then reo
 Ekahau Site Survey is a commercial product of Ekahau, now part of Ziff Davis. Windows, CAD formats, and adapter names are trademarks of their respective owners. Feature availability and hardware support depend on the licensed edition and adapter firmware.
 
 <!-- m:b6f25cb925 -->
+
